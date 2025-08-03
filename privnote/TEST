@@ -1,0 +1,38 @@
+
+
+$ sudo passwd postgres
+[sudo] password for ubuntu: ubuntu
+New password:  ubuntu
+Retype new password: ubuntu
+passwd: password updated successfully
+
+
+$ su - postgres
+Password: ubuntu
+postgres@ubuntu:~$ 
+
+postgres@ubuntu:~$ psql
+psql (16.9 (Ubuntu 16.9-0ubuntu0.24.04.1))
+Type "help" for help.
+
+postgres=# 
+
+create user test with password 'test';
+alter role test with createdb;
+alter role test with password 'test';
+
+
+postgres=# \du
+                             List of roles
+ Role name |                         Attributes                         
+-----------+------------------------------------------------------------
+ postgres  | Superuser, Create role, Create DB, Replication, Bypass RLS
+ test      | Create DB
+
+postgres=# \q
+
+vi /etc/postgresql/16/main/pg_hba.conf
+
+#local   all             all                                     peer
+local   all             all                                     trust
+

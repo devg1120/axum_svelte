@@ -1,0 +1,16 @@
+cargo install sqlx-cli
+
+//export DATABASE_URL=sqlite:database.sqlite
+export DATABASE_URL=sqlite:db.sqlite
+
+echo $DATABASE_URL
+
+sqlx database create
+
+sqlx migrate run
+------------------------------------
+cago run create-admin --username devg1120
+----------------------------------
+cd target/debug
+ ./svelaxum  create-admin --username devg1120
+

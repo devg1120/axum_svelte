@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+
+members = [
+    #"common", # add the common crate back if needed
+    "backend",
+]

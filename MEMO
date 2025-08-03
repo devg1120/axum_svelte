@@ -1,0 +1,28 @@
+
+
+privnote
+
+    docker compose -f postgres-docker-compose.yml up -d
+    psql -h 127.0.0.1 -p 5432 -U postgres
+    
+    cd server
+    cargo run
+    http://127.0.0.1:4000/api
+    
+    cd ../web
+    npm run dev
+    http://127.0.0.1:3000
+    
+    docker compose -f postgres-docker-compose.yml stop
+
+
+
+template-axum-svelte
+    cd frontend
+    yarn
+    npn run build .... static  js
+
+    cd backend
+    cargo run
+
+    axum server http://127.0.0.1:3000/
