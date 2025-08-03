@@ -1,3 +1,13 @@
+sveltekit-axum
+https://github.com/taroosg/sveltekit-axum
+
+ docker compose up -d
+
+ cd frontend
+ yarn
+ npm run dev
+
+ http://localhost:5173/
 
 
 privnote
